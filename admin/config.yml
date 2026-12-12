@@ -3,21 +3,19 @@ backend:
   repo: mosonemma/creation-steppers
   branch: master
 
-# Optional: uncomment so edits go through Draft > In review > Ready, and
-# the site only redeploys when an editor clicks Publish (saves Netlify credits).
 # publish_mode: editorial_workflow
 
-# Uploaded photos are saved here in the repo and served from /photos/uploads
 media_folder: photos/uploads
 public_folder: /photos/uploads
 
 collections:
-  - name: site
-    label: Website content
+  - name: pages
+    label: Pages
     files:
-      - name: content
-        label: Homepage and site content
-        file: content.json
+      # ============ HOME PAGE ============
+      - name: home
+        label: Home
+        file: content/home.json
         format: json
         fields:
           - label: News and Projects
@@ -25,121 +23,82 @@ collections:
             widget: list
             summary: "{{fields.title}}"
             fields:
-              - label: Title
-                name: title
-                widget: string
-              - label: Category and location
-                name: category
-                widget: string
-                hint: "For example: Advocacy · Amudat District"
-              - label: Summary
-                name: summary
-                widget: text
-              - label: Image
-                name: image
-                widget: image
-                required: false
-
-          - label: Team
-            name: team
-            widget: list
-            summary: "{{fields.name}}"
-            fields:
-              - label: Full name
-                name: name
-                widget: string
-              - label: Role
-                name: role
-                widget: string
-              - label: Short bio
-                name: bio
-                widget: text
-                required: false
-              - label: Photo
-                name: photo
-                widget: image
-                required: false
+              - { label: Title, name: title, widget: string }
+              - { label: Category and location, name: category, widget: string, hint: "For example: Advocacy · Amudat District" }
+              - { label: Summary, name: summary, widget: text }
+              - { label: Image, name: image, widget: image, required: false }
 
           - label: Testimonials
             name: testimonials
             widget: list
             summary: "{{fields.author}}"
             fields:
-              - label: Quote
-                name: quote
-                widget: text
-              - label: Name and place
-                name: author
-                widget: string
+              - { label: Quote, name: quote, widget: text }
+              - { label: Name and place, name: author, widget: string }
 
           - label: Partners
             name: partners
             widget: list
             summary: "{{fields.name}}"
             fields:
-              - label: Partner name
-                name: name
-                widget: string
-              - label: Website
-                name: website
-                widget: string
-                required: false
-              - label: Logo
-                name: logo
-                widget: image
-                required: false
+              - { label: Partner name, name: name, widget: string }
+              - { label: Website, name: website, widget: string, required: false }
+              - { label: Logo, name: logo, widget: image, required: false }
+
+          - label: Impact numbers
+            name: stats
+            widget: object
+            fields:
+              - { label: Youths trained annually, name: youths, widget: string }
+              - { label: Projects completed, name: projects, widget: string }
+              - { label: Partners, name: partners, widget: string }
+
+          - label: Contact and social links
+            name: settings
+            widget: object
+            fields:
+              - { label: Contact email, name: email, widget: string, required: false }
+              - { label: Phone, name: phone, widget: string, required: false }
+              - { label: Address, name: address, widget: string, required: false }
+              - { label: Facebook link, name: facebook, widget: string, required: false }
+              - { label: Instagram link, name: instagram, widget: string, required: false }
+              - { label: X link, name: x, widget: string, required: false }
 
           - label: FAQ
             name: faq
             widget: list
             summary: "{{fields.question}}"
             fields:
-              - label: Question
-                name: question
-                widget: string
-              - label: Answer
-                name: answer
-                widget: text
+              - { label: Question, name: question, widget: string }
+              - { label: Answer, name: answer, widget: text }
 
-          - label: Impact numbers
-            name: stats
-            widget: object
+      # ============ STAFF PAGE (last) ============
+      - name: staff
+        label: Staff
+        file: content/staff.json
+        format: json
+        fields:
+          - label: Staff
+            name: staff
+            widget: list
+            summary: "{{fields.name}}"
             fields:
-              - label: Youths trained annually
-                name: youths
-                widget: string
-              - label: Projects completed
-                name: projects
-                widget: string
-              - label: Partners
-                name: partners
-                widget: string
+              - { label: Full name, name: name, widget: string }
+              - { label: Role, name: role, widget: string }
+              - { label: Short bio, name: bio, widget: text, required: false }
+              - { label: Photo, name: photo, widget: image, required: false }
 
-          - label: Site settings
-            name: settings
-            widget: object
+          - label: Board of Governors
+            name: board
+            widget: list
+            summary: "{{fields.name}}"
             fields:
-              - label: Contact email
-                name: email
+              - { label: Full name, name: name, widget: string }
+              - { label: Role, name: role, widget: string }
+              - { label: Short bio, name: bio, widget: text, required: false }
+              - { label: Photo, name: photo, widget: image, required: false }
+              - label: Reports to
+                name: reports_to
                 widget: string
                 required: false
-              - label: Phone
-                name: phone
-                widget: string
-                required: false
-              - label: Address
-                name: address
-                widget: string
-                required: false
-              - label: Facebook link
-                name: facebook
-                widget: string
-                required: false
-              - label: Instagram link
-                name: instagram
-                widget: string
-                required: false
-              - label: X link
-                name: x
-                widget: string
-                required: false
+                hint: "Exact full name of who they report to. Leave empty for the top person (Chairperson)."

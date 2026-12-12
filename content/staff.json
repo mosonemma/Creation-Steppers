@@ -1,0 +1,97 @@
+{
+  "staff": [
+    {
+      "name": "Etapukan Moses Isura a.k.a Mozerox",
+      "role": "Chief Executive Officer",
+      "bio": "Founder and visionary leader of CSYDI. Passionate about youth empowerment and community development.",
+      "photo": "/photos/staffs/Staff_002.webp"
+    },
+    {
+      "name": "Loduk Samuel",
+      "role": "Programs Manager",
+      "bio": "Leads project planning and implementation, manages teams and budgets, ensures compliance, engages stakeholders, and delivers measurable results",
+      "photo": "/photos/staffs/Staff_003.webp"
+    },
+    {
+      "name": "Ikoojo Michael Isura",
+      "role": "Monitoring & Evaluation",
+      "bio": "Leads the monitoring and evaluation processes to ensure project goals are effectively achieved.",
+      "photo": "/photos/staffs/Staff_004.webp"
+    },
+    {
+      "name": "Chepkemoi Brenda",
+      "role": "Project Officer",
+      "bio": "Coordinates project planning, implementation, and community outreach activities.",
+      "photo": "/photos/staffs/Staff_008.webp"
+    },
+    {
+      "name": "Chemutai Elizabeth",
+      "role": "Operations Officer",
+      "bio": "Ensures smooth day-to-day operations and manages logistics across projects.",
+      "photo": "/photos/staffs/Staff_008.jpeg"
+    },
+    {
+      "name": "Akiror Seraphina",
+      "role": "Office Assistant",
+      "bio": "Participates in General Office Support",
+      "photo": "/photos/staffs/Staff_007.jpeg"
+    },
+    {
+      "name": "Moson Emmanuel",
+      "role": "Information & Technology",
+      "bio": "Manages, maintains, and secures digital infrastructure, networks, and software systems.",
+      "photo": "/photos/staffs/Staff_006.webp"
+    }
+  ],
+  "board": [
+    {
+      "name": "Dr.Loyce Nangiro Faith",
+      "role": "Board Chairperson",
+      "bio": "Provides overall strategic leadership and direction to the Board of Governors.",
+      "photo": "/photos/staffs/Staff_001.webp",
+      "reports_to": ""
+    },
+    {
+      "name": "Etapukan Moses Isura",
+      "role": "General Board Secretary",
+      "bio": "Maintains board records, minutes, and official correspondence.",
+      "photo": "/photos/staffs/Staff_002.webp",
+      "reports_to": "Dr.Loyce Nangiro Faith"
+    },
+    {
+      "name": "Lodim David",
+      "role": "Board Treasurer",
+      "bio": "Oversees financial governance and reporting to the board.",
+      "photo": "/photos/staffs/Staff_009.jpeg",
+      "reports_to": "Dr.Loyce Nangiro Faith"
+    },
+    {
+      "name": "Chemasuet Abdulaziz Terah",
+      "role": "Board Publicity",
+      "bio": "Supports the board's communication and publicity.",
+      "photo": "/photos/staffs/Staff_005.webp",
+      "reports_to": "Dr.Loyce Nangiro Faith"
+    },
+    {
+      "name": "Cheptoo Regina",
+      "role": "Board Member",
+      "bio": "Contributes oversight and expertise to CSYDI's governance.",
+      "photo": "/photos/staffs/Staff_010.jpeg",
+      "reports_to": "Chemasuet Abdulaziz Terah"
+    },
+    {
+      "name": "Echeku Jacob",
+      "role": "Board Member",
+      "bio": "Contributes oversight and expertise to CSYDI's governance.",
+      "photo": "/photos/staffs/Staff_000.webp",
+      "reports_to": "Chemasuet Abdulaziz Terah"
+    },
+    {
+      "name": "Ayenget Daniel",
+      "role": "Board Member",
+      "bio": "Contributes oversight and expertise to CSYDI's governance.",
+      "photo": "/photos/staffs/Staff_000.webp",
+      "reports_to": "Chemasuet Abdulaziz Terah"
+    }
+  ]
+}

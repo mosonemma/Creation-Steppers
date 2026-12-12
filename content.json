@@ -1,0 +1,85 @@
+{
+  "news": [
+    {
+      "title": "Simama! Say NO to Harmful Practices",
+      "category": "Advocacy · Amudat District",
+      "summary": "CSYDI has launched a 3-month, student-led project tackling child marriage, FGM, and gender-based violence across Loroo and Abiliyep Sub-counties. Through school clubs, community dialogues, drama, and media campaigns, students and residents are working together to protect the rights of adolescent girls.",
+      "image": ""
+    },
+    {
+      "title": "Community Influencers Summit on Ending FGM",
+      "category": "Partnership · Soroti",
+      "summary": "CSYDI joined the Community Influencers Empowerment Summit hosted by Naguru Teenage Centre in Soroti, bringing together advocates to explore storytelling and community engagement strategies for ending FGM.",
+      "image": ""
+    }
+  ],
+  "team": [],
+  "testimonials": [
+    {
+      "quote": "CSYDI gave me a voice. Training as a peace champion in Amudat raised my confidence and standing in my community.",
+      "author": "Cheptum Miriam"
+    },
+    {
+      "quote": "CSYDI helped me gain tailoring and craft-making skills that changed my life.",
+      "author": "Apet, Amudat District"
+    },
+    {
+      "quote": "We travelled all the way to Yumbe District to showcase our skills and learn from other youth.",
+      "author": "CSYDI Team that travelled to Yumbe"
+    },
+    {
+      "quote": "CSYDI shaped my career path. Through mentorship and hands-on digital projects, I found my passion for software engineering and the confidence to build real solutions.",
+      "author": "Moson Emmanuel"
+    },
+    {
+      "quote": "CSYDI gave me computer and music production skills — building my IT confidence and hands-on experience with production equipment.",
+      "author": "Rotich Amos - (Dj Heights)"
+    }
+  ],
+  "partners": [
+    {
+      "name": "Actionaid",
+      "website": "",
+      "logo": "photos/logos/actionaid.png"
+    },
+    {
+      "name": "Defender",
+      "website": "",
+      "logo": "photos/logos/defend.png"
+    },
+    {
+      "name": "Mercy Corps",
+      "website": "",
+      "logo": "photos/logos/mercycorps.png"
+    },
+    {
+      "name": "Kalya FM",
+      "website": "",
+      "logo": "photos/logos/kalyafm.png"
+    },
+    {
+      "name": "CECORE",
+      "website": "",
+      "logo": "photos/logos/cecore.jpg"
+    },
+    {
+      "name": "KHH",
+      "website": "",
+      "logo": "photos/logos/khh.JPG"
+    }
+  ],
+  "faq": [],
+  "stats": {
+    "youths": "200",
+    "projects": "10",
+    "partners": "8"
+  },
+  "settings": {
+    "email": "",
+    "phone": "",
+    "address": "",
+    "facebook": "https://www.facebook.com/share/1CMmXdbfuc/?mibextid=wwXIfr",
+    "instagram": "https://www.instagram.com/csydi_org/",
+    "x": "https://x.com/csydiorg/"
+  }
+}

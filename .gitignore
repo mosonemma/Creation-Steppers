@@ -1,0 +1,12 @@
+# editor and tool folders
+.claudio/
+.vscode/
+
+# secrets and dependencies
+.env
+.env.*
+node_modules/
+
+# Windows junk
+Thumbs.db
+desktop.ini
